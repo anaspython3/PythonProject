@@ -1,3 +1,5 @@
+//https://www.cypress.io/app#browser_testing
+//https://docs.pytest.org/en/stable/how-to/usage.html
 
 package javaapplication1;
 
